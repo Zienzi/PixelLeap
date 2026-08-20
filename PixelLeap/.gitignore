@@ -1,0 +1,49 @@
+# This .gitignore matches Unity's official recommended one.
+# Paste this into the root of your Unity project (next to the Assets folder).
+
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+
+/[Aa]ssets/AssetStoreTools*
+/[Aa]ssets/Plugins/Editor/JetBrains*
+
+# Visual Studio / VS Code / Rider cache
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity3D generated meta files that should NOT be ignored are already covered
+# (we intentionally do NOT ignore *.meta files elsewhere)
+*.apk
+*.unitypackage
+*.app
+
+# Crashlytics generated file
+crashlytics-build.properties
+
+# Packed Addressables
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+
+# Editor generated TextMesh Pro stuff that should be ignored on clone
+/[Aa]ssets/TextMesh Pro/Fonts*
+/[Aa]ssets/TextMesh Pro/Resources/Fonts & Materials*
